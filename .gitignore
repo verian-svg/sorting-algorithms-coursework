@@ -9,3 +9,5 @@
 *.fls
 *.w18
 main.pdf
+_minted*
+*.ppm
