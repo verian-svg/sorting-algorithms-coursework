@@ -1,0 +1,60 @@
+Алгоритмы сортировки являются фундаментальной частью computer science. 
+Они используются повсеместно "--- от баз данных до компьютерной графики 
+\cite{Knut1998}.
+
+\textbf{Цель работы} "--- исследовать и сравнить эффективность алгоритмов 
+сортировки \texttt{QuickSort} и \texttt{BubbleSort} на массивах различной 
+размерности.
+
+\textbf{Задачи:}
+\begin{enumerate}
+    \item Изучить теоретические основы алгоритмов сортировки.
+    \item Реализовать алгоритмы на языке \texttt{C++}.
+    \item Провести сравнительный анализ временной сложности.
+    \item Визуализировать полученные результаты.
+\end{enumerate}
+sections/theory.tex
+latex
+\subsection{Алгоритм QuickSort}
+
+Алгоритм \texttt{QuickSort} использует стратегию «разделяй и властвуй» 
+\cite{Sedgewick2011}. Вычислительная сложность определяется рекуррентным 
+соотношением:
+
+\begin{equation}
+    T(n) = 2T\left(\frac{n}{2}\right) + O(n),
+    \label{eq:quicksort_recurrence}
+\end{equation}
+
+где $T(n)$ "--- время работы алгоритма на массиве размера $n$.
+
+В среднем случае глубина рекурсии составляет $O(\log n)$, что даёт общую 
+сложность:
+
+\begin{equation}
+    T_{\text{avg}}(n) = O(n \log n).
+    \label{eq:quicksort_avg}
+\end{equation}
+
+\subsection{Алгоритм BubbleSort}
+
+Алгоритм \texttt{BubbleSort} основан на попарном сравнении соседних элементов. 
+Количество сравнений в худшем случае составляет:
+
+\begin{equation}
+    C(n) = \sum_{i=1}^{n-1} (n-i) = \frac{n(n-1)}{2},
+    \label{eq:bubblesort_complexity}
+\end{equation}
+
+что даёт квадратичную сложность $T(n) = O(n^2)$ \cite{Cormen2009}.
+
+На рисунке~\ref{fig:complexity} представлено графическое сравнение теоретической 
+сложности алгоритмов.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/complexity_plot.png}
+    \caption{Сравнение асимптотической сложности алгоритмов сортировки}
+    \label{fig:complexity}
+\end{figure}
+

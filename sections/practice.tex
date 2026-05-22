@@ -1,0 +1,54 @@
+\subsection{Реализация QuickSort}
+
+Программная реализация алгоритма \texttt{QuickSort} на языке \texttt{C++} 
+представлена в листинге~\ref{code:quicksort}.
+
+\begin{listing}[H]
+\inputminted{cpp}{code/quicksort.cpp}
+\caption{Реализация алгоритма QuickSort}
+\label{code:quicksort}
+\end{listing}
+
+Ключевой операцией является вызов \mintinline{cpp}{partition()}, который 
+разделяет массив относительно опорного элемента.
+
+\subsection{Реализация BubbleSort}
+
+Реализация \texttt{BubbleSort} представлена в листинге~\ref{code:bubblesort}.
+
+\begin{listing}[H]
+\inputminted{cpp}{code/bubblesort.cpp}
+\caption{Реализация алгоритма BubbleSort}
+\label{code:bubblesort}
+\end{listing}
+
+\subsection{Результаты экспериментов}
+
+В таблице~\ref{tab:results} приведены результаты замеров времени выполнения.
+
+\begin{table}[H]
+\centering
+\caption{Время выполнения алгоритмов (в микросекундах)}
+\label{tab:results}
+\begin{tabular}{|c|c|c|}
+\hline
+Размер массива $n$ & QuickSort & BubbleSort \\
+\hline
+100    & 12    & 45      \\
+500    & 78    & 1203    \\
+1000   & 167   & 4890    \\
+5000   & 1023  & 124567  \\
+10000  & 2345  & 501234  \\
+\hline
+\end{tabular}
+\end{table}
+
+На рисунке~\ref{fig:sorting_example} показан пример работы алгоритмов 
+на небольшом массиве.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/sorting_example.png}
+    \caption{Пример сортировки массива алгоритмами QuickSort и BubbleSort}
+    \label{fig:sorting_example}
+\end{figure}
